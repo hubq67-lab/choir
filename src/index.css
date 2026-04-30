@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@200;300;400;500;700&family=Pretendard:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", serif;
+  --font-sans: "Pretendard", "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-edit-bg: #FDFCF9;
+  --color-edit-text: #1A1A1A;
+  --color-edit-accent: #8C7A5B;
+  --color-edit-light: #F5F2EA;
+  --color-edit-border: #D4C4A8;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-edit-bg);
+  color: var(--color-edit-text);
+}
